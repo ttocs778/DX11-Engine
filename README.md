@@ -1,6 +1,7 @@
 # DX11 Game Engine Prototype
 
 A small game engine written from scratch in C++ on top of DirectX 11. Each folder is one step of the build, and each step is a complete, runnable project that includes everything from the steps before it.
+
 [Full Writeup](https://www.scott-tang.com/portfolio/dx11-engine)
 | Folder | What it adds |
 |---|---|
